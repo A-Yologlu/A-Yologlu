@@ -1,14 +1,14 @@
 <pre>
 ##################***********************##*****    Anıl Yiğit Yoloğlu
 ########***##***++=-==--===+***********##*******    -----------------
-############*=-::.........::-=******####********    OS: Windows, Ubuntu (WSL), Kali (dualboot)
+############*=-::.........::-=******####********    OS: Windows, Ubuntu (WSL), Fedora (dualboot)
 ###########*=...    ..  .. ..:-+*#####**********    Host: Saxion University of Applied Sciences
-##########*=.. ..:--:::--:..  .:+*##*********###    Kernel: Second-Year Applied Computer Science && First-Year IT (Cybersecurity)
+##########*=.. ..:--:::--:..  .:+*##*********###    Kernel: Second-Year Applied Computer Science
 ##########+. .:-==++++++++==:. .:*#*******+=++*#    Uptime: 18 years
 ##########*..-------=++=======:.:*********+=++**    
-+#%########+:=-:-::.-+=:::::-++:=#***######*****    Languages.Programming: C, C++, Python, Java
++#%########+:=-:-::.-+=:::::-++:=#***######*****    Languages.Programming: C, C++, C#, Python, Java
 ==#%%%######==--::::=*+::::--++=###*#####*******    Languages.Speaking:    Dutch, English, Turkish
-=+#%%%%%%%#**+++++++***++==+++**###*#####*******    Tools:                 Zed, IntelliJ, SQL SMS, WireShark, Git
+=+#%%%%%%%#**+++++++***++==+++**###*#####*******    Tools:                 Zed, PostgreSQL, WireShark, Git
 +#%%%%%%%%*====+**+--=-+***++++=+##*############    Hardware:              Asus Zenbook 14
 #%%%%%%%%%*+===+++=::::=**++=+++*%%*############    
 %%%%%%%%%%#++====--------=+++++*%%%#*###########    Hobbies.Sport: Kickboxing, MMA
